@@ -28,7 +28,7 @@ using namespace std;
 // ————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 const int N = 2e5 + 5, M = 1e3, LOG = 20, inf = 0x3f3f3f3f;
 ll infLL = 0x3f3f3f3f3f3f3f3f;
-ll x , k , c , target , primes[11];
+ll cnt , k , c , target , primes[11];
 map<ll , ll>memo;
 
 ll solve(ll n)
@@ -52,9 +52,9 @@ ll solve(ll n)
 }
 
 void TC() {
-    cin >> x >> k >> c;
+    cin >> cnt >> k >> c;
     for (int i = 0 ; i < k ; i++) cin >> primes[i];
-    cout << solve(x) << endl;
+    cout << solve(cnt) << endl;
 }
 void file()
 {
