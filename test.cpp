@@ -1,7 +1,7 @@
 // "ولا تقولن لشيء إني فاعل ذلك غدا"
 // "إلا أن يشاء الله واذكر ربك إذا نسيت وقل عسى أن يهديني ربي لأقرب من هذا رشدا"
 
-// LINK : https://codeforces.com/group/Rilx5irOux/contest/526482/problem/D
+// LINK :
 #include <bits/stdc++.h>
 using namespace std;
 #define ll long long
@@ -30,18 +30,7 @@ const int N = 2e5 + 5, M = 1e3, LOG = 20, inf = 0x3f3f3f3f;
 ll infLL = 0x3f3f3f3f3f3f3f3f;
 
 void TC() {
-    int n;
-    cin >> n;
-    vector<int>a(n);
-    int Xor = 0;
-    for (int i = 0; i < n; ++i)
-    {
-        cin >> a[i];
-        if (a[i] == 1) continue;
-        if (round(sqrt(a[i])) * round(sqrt(a[i])) == a[i]) Xor ^= 2;
-        else Xor ^= 1;
-    }
-    cout << (Xor ? "Bolbol"  : "Balabeelo") << nl;
+    
 }
 void file()
 {
@@ -58,7 +47,7 @@ int main() {
     // test-independent code ——————————————————————
     // ————————————————————————————————————————————
     ll tc = 1;
-    cin >> tc;
+    //     cin >> tc;
     while (tc--)
     {
         TC();
