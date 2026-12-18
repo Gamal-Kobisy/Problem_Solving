@@ -28,9 +28,17 @@ using namespace std;
 // ————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 const int N = 2e5 + 5, M = 1e3, LOG = 20, inf = 0x3f3f3f3f;
 ll infLL = 0x3f3f3f3f3f3f3f3f;
+int n;
+
+ll fib(int x)
+{
+    if (x <= 1) return x;
+    return fib(x-1)+fib(x-2);
+}
 
 void TC() {
-    
+    cin >> n;
+    cout << fib(n) << endl;
 }
 void file()
 {
